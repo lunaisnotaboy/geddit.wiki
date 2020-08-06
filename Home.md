@@ -1,0 +1,1 @@
+The Geddit Wiki is located at [docs.becausetrigger.ga](https://docs.becausetrigger.ga/).
